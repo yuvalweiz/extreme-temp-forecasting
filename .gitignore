@@ -1,0 +1,16 @@
+# --- run artifacts (regenerable via the commands in README) ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+runs/
+framebank*/
+experiments_real/nninterp/daily_sv.npz
+*.log
+*.out
+*.err
+# checkpoints: forecaster checkpoints are heavy and regenerable. The interpolation
+# network (nninterp.pt, <1 MB) is versioned deliberately for exact reproduction.
+experiments_real/**/ckpt*.pt
+experiments_real/**/model_*.pt
+experiments_real/pretrain_*.pt
